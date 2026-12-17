@@ -1,0 +1,6 @@
+{
+  "sources": [
+    {"name": "공식 기관명", "url": "https://example.org/feed.xml"}
+  ],
+  "keywords": ["권선", "수원"]
+}
